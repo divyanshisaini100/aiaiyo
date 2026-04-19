@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --palette-rausch: #ff385c;
+  --palette-rausch-deep: #e00b41;
+  --palette-text-primary: #222222;
+  --palette-text-secondary: #6a6a6a;
+  --palette-text-disabled: rgba(0, 0, 0, 0.24);
+  --palette-legal: #428bff;
+  --palette-border: #c1c1c1;
+  --palette-surface: #f2f2f2;
+  --palette-luxe: #460479;
+  --palette-plus: #92174d;
+  --shadow-card: rgba(0,0,0,0.02) 0px 0px 0px 1px, rgba(0,0,0,0.04) 0px 2px 6px, rgba(0,0,0,0.1) 0px 4px 8px;
+  --shadow-hover: rgba(0,0,0,0.08) 0px 4px 12px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #222222;
+  font-family: 'Circular', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove dark mode overrides */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #ffffff;
+    color: #222222;
+  }
+}
